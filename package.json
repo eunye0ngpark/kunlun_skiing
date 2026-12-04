@@ -1,0 +1,23 @@
+{
+  "name": "kunlun-skiing",
+  "version": "1.0.0",
+  "description": "昆仑滑雪 Kunlun Skiing: a custom edition of Cold Smoke with a live animated title scene and procedural skiing.",
+  "license": "MIT",
+  "private": true,
+  "homepage": "https://eunye0ngpark.github.io/kunlun_skiing/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eunye0ngpark/kunlun_skiing.git"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "check": "node tools/check-native.js",
+    "motion": "node tools/motion/run.js",
+    "start": "node build.js && node tools/serve.js",
+    "build:xhs": "node tools/build-xhs.js",
+    "build:pages": "node tools/prepare-pages.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
